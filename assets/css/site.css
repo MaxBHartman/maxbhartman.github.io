@@ -74,6 +74,9 @@ section:first-of-type { border-top: none; }
 /* ---- hero (landing page) ---- */
 .hero { padding: 88px 0 56px; border-top: none; }
 .hero h1 { font-weight: 600; font-size: clamp(36px, 8vw, 60px); line-height: 1.05; letter-spacing: .01em; margin: 0 0 18px; }
+.hero-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 0 0 18px; }
+.hero-head h1 { margin: 0; }
+.headshot { width: 132px; height: 132px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 1px solid var(--line); }
 .hero .tagline { font-family: var(--mono); font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin: 0 0 28px; }
 .hero p.bio { font-size: 17px; line-height: 1.7; max-width: 62ch; font-weight: 300; margin: 0 0 28px; }
 .link-row { display: flex; flex-wrap: wrap; gap: 10px 20px; font-family: var(--mono); font-size: 12.5px; }
@@ -117,4 +120,5 @@ footer.site-footer {
   .entry .when { padding-top: 0; }
   .card-grid { grid-template-columns: 1fr; }
   .site-nav .links { gap: 14px 18px; }
+  .headshot { width: 88px; height: 88px; }
 }
